@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Virat Kohli",
+    "country": "India",
+    "playing_position": "Batsman",
+    "rating": 9.8,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 2500000,
+    "image": "https://i.ibb.co.com/tMQ7PTy2/image.png"
+  },
+  {
+    "id": 2,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "playing_position": "Batsman",
+    "rating": 9.6,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 2200000,
+    "image": "https://i.ibb.co.com/FbDcm0Jq/image.png"
+  },
+  {
+    "id": 3,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "playing_position": "Batsman",
+    "rating": 9.4,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 2000000,
+    "image": "https://i.ibb.co.com/LXJNt6Hk/image.png"
+  },
+  {
+    "id": 4,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "playing_position": "Batsman",
+    "rating": 9.3,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 1900000,
+    "image": "https://i.ibb.co.com/ZsD9FgH/image.png"
+  },
+  {
+    "id": 5,
+    "name": "Joe Root",
+    "country": "England",
+    "playing_position": "Batsman",
+    "rating": 9.2,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 1800000,
+    "image": "https://i.ibb.co.com/vxmsPgqC/image.png"
+  },
+  {
+    "id": 6,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "playing_position": "Bowler",
+    "rating": 9.1,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand leg-spin",
+    "price": 1700000,
+    "image": "https://i.ibb.co.com/60tPFns4/image.png"
+  },
+  {
+    "id": 7,
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "playing_position": "Bowler",
+    "rating": 9.0,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand fast",
+    "price": 1600000,
+    "image": "https://i.ibb.co.com/608Rt8W0/image.png"
+  },
+  {
+    "id": 8,
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "playing_position": "Bowler",
+    "rating": 8.9,
+    "batting_hand": "Left-hand bat",
+    "bowling_hand": "Left-hand fast",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/G435GWPP/image.png"
+  },
+  {
+    "id": 9,
+    "name": "Ben Stokes",
+    "country": "England",
+    "playing_position": "All-rounder",
+    "rating": 9.0,
+    "batting_hand": "Left-hand bat",
+    "bowling_hand": "Right-hand medium-fast",
+    "price": 2100000,
+    "image": "https://i.ibb.co.com/wNYbff7V/image.png"
+  },
+  {
+    "id": 10,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "playing_position": "All-rounder",
+    "rating": 8.8,
+    "batting_hand": "Left-hand bat",
+    "bowling_hand": "Left-hand orthodox spin",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/hR1LG0FG/image.png"
+  },
+  {
+    "id": 11,
+    "name": "David Warner",
+    "country": "Australia",
+    "playing_position": "Batsman",
+    "rating": 8.7,
+    "batting_hand": "Left-hand bat",
+    "bowling_hand": "Right-hand",
+    "price": 1300000,
+    "image": "https://i.ibb.co.com/Z69mHXfj/image.png"
+  },
+  {
+    "id": 12,
+    "name": "Andre Russell",
+    "country": "West Indies",
+    "playing_position": "All-rounder",
+    "rating": 8.6,
+    "batting_hand": "Right-hand bat",
+    "bowling_hand": "Right-hand fast-medium",
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/jYqcnBs/image.png"
+  }
+]
